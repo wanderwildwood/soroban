@@ -286,14 +286,14 @@ private fun Display(tape: String?, sum: String, below: String?, onTape: () -> Un
             TextMMD(
                 text = below ?: "",
                 style = MaterialTheme.typography.titleLarge,
+                // An answer is never cut: a long one is drawn narrower.
                 maxLines = 1,
-                overflow = TextOverflow.Ellipsis,
+                softWrap = false,
+                modifier = Modifier.narrowToFit(from = 0f),
             )
         }
     }
 }
-
-/** The last [n] characters of [s], marked as cut where the beginning was dropped. */
 
 @Composable
 fun ActionButton(label: String, onClick: () -> Unit) {

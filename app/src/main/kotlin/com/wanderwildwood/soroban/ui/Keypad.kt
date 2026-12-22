@@ -1,5 +1,11 @@
 package com.wanderwildwood.soroban.ui
 
+import androidx.compose.ui.unit.em
+import androidx.compose.ui.text.style.BaselineShift
+import androidx.compose.ui.text.withStyle
+import androidx.compose.ui.text.buildAnnotatedString
+import androidx.compose.ui.text.SpanStyle
+import androidx.compose.ui.text.AnnotatedString
 import android.view.HapticFeedbackConstants
 import androidx.compose.foundation.background
 import androidx.compose.foundation.clickable
@@ -116,6 +122,13 @@ private fun Cell(key: Key?, vibrate: Boolean, lineRight: Boolean, lineBelow: Boo
     }
 }
 
+/** A label as it is drawn: the raised y is a small ordinary y, as few fonts have the letter \u02B8 itself. */
+private fun faceOf(label: String): AnnotatedString = buildAnnotatedString {
+    label.forEach { c ->
+        if (c == '\u02B8') withStyle(SpanStyle(fontSize = 0.7.em, baselineShift = BaselineShift.Superscript)) { append('y') } else append(c)
+    }
+}
+
 @Composable
 private fun KeyFace(key: Key, color: Color) {
     if (key.icon != null) {
@@ -127,7 +140,7 @@ private fun KeyFace(key: Key, color: Color) {
         )
     } else {
         TextMMD(
-            text = key.label,
+            text = faceOf(key.label),
             color = color,
             textAlign = TextAlign.Center,
             maxLines = 1,
