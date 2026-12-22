@@ -1,5 +1,9 @@
 package com.wanderwildwood.soroban.ui
 
+import androidx.compose.runtime.remember
+import androidx.compose.foundation.layout.BoxWithConstraints
+import androidx.compose.ui.unit.Constraints
+import androidx.compose.ui.text.rememberTextMeasurer
 import android.content.ClipData
 import android.content.ClipboardManager
 import android.content.Context
@@ -248,18 +252,30 @@ private fun Display(tape: String?, sum: String, below: String?, onTape: () -> Un
                 textAlign = TextAlign.End,
             )
         }
-        Box(
+        BoxWithConstraints(
             Modifier
                 .fillMaxWidth()
                 .height(104.dp)
                 .combinedClickable(onClick = {}, onLongClick = onHold, onLongClickLabel = stringResource(R.string.cd_sum_actions)),
             contentAlignment = Alignment.BottomEnd,
         ) {
+            // The sum is the instrument's reading, sized to be read at arm's length.
+            val long = sum.length > 13
+            val reading = MaterialTheme.typography.bodyLarge.copy(
+                fontSize = if (long) 30.sp else 42.sp,
+                lineHeight = if (long) 36.sp else 48.sp,
+                fontWeight = FontWeight.Medium,
+            )
+            val measurer = rememberTextMeasurer()
+            val width = constraints.maxWidth
             TextMMD(
-                text = tail(sum, 40),
-                // The sum is the instrument's reading, sized to be read at arm's length.
-                fontSize = if (sum.length > 13) 30.sp else 42.sp,
-                lineHeight = if (sum.length > 13) 36.sp else 48.sp,
+                text = remember(sum, reading, width) {
+                    keptTail(sum, 40) {
+                        !measurer.measure(it, reading, maxLines = 2, constraints = Constraints(maxWidth = width)).hasVisualOverflow
+                    }
+                },
+                fontSize = if (long) 30.sp else 42.sp,
+                lineHeight = if (long) 36.sp else 48.sp,
                 fontWeight = FontWeight.Medium,
                 maxLines = 2,
                 textAlign = TextAlign.End,
@@ -278,7 +294,6 @@ private fun Display(tape: String?, sum: String, below: String?, onTape: () -> Un
 }
 
 /** The last [n] characters of [s], marked as cut where the beginning was dropped. */
-private fun tail(s: String, n: Int): String = if (s.length <= n) s else "…" + s.takeLast(n - 1)
 
 @Composable
 fun ActionButton(label: String, onClick: () -> Unit) {

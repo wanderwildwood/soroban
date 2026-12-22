@@ -131,6 +131,8 @@ private fun KeyFace(key: Key, color: Color) {
             color = color,
             textAlign = TextAlign.Center,
             maxLines = 1,
+            softWrap = false,
+            modifier = Modifier.padding(horizontal = 2.dp).narrowToFit(),
             // A key's figure is an instrument's, like a speedometer's, and is sized to the key
             // rather than to the type scale: 30sp digits are what stock calculators use here.
             fontSize = when { key.mode -> 16.sp; key.small -> 22.sp; else -> 30.sp },

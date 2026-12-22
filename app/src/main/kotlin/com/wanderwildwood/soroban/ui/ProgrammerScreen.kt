@@ -1,5 +1,8 @@
 package com.wanderwildwood.soroban.ui
 
+import androidx.compose.foundation.layout.BoxWithConstraints
+import androidx.compose.runtime.remember
+import androidx.compose.ui.text.rememberTextMeasurer
 import androidx.compose.foundation.ExperimentalFoundationApi
 import androidx.compose.foundation.background
 import androidx.compose.foundation.clickable
@@ -101,18 +104,24 @@ fun ProgrammerScreen(vm: ProgrammerViewModel, onLeave: () -> Unit) {
 @Composable
 private fun ProgDisplay(s: ProgState, value: Long?, onHold: () -> Unit) {
     Column(Modifier.fillMaxWidth().padding(horizontal = 16.dp)) {
-        Box(
+        BoxWithConstraints(
             Modifier.fillMaxWidth().height(44.dp)
                 // Not a press: the sum answers a long press (copy, paste), nothing more.
                 .pointerInput(Unit) { detectTapGestures(onLongPress = { onHold() }) },
             contentAlignment = Alignment.CenterEnd,
         ) {
             val sum = show(s)
+            val reading = MaterialTheme.typography.bodyLarge.copy(fontSize = 28.sp, fontWeight = FontWeight.Medium)
+            val measurer = rememberTextMeasurer()
+            val width = constraints.maxWidth
+            val kept = remember(sum, reading, width) {
+                keptTail(sum, 26) { measurer.measure(it, reading, softWrap = false, maxLines = 1).size.width <= width }
+            }
             TextMMD(
                 text = when {
                     s.error -> stringResource(R.string.calc_error)
                     sum.isEmpty() -> "0"
-                    else -> tailOf(sum, 26)
+                    else -> kept
                 },
                 fontSize = 28.sp,
                 fontWeight = FontWeight.Medium,
@@ -160,8 +169,6 @@ private fun show(s: ProgState): String = s.tokens.joinToString("") {
         PToken.Close -> ")"
     }
 }
-
-private fun tailOf(s: String, n: Int) = if (s.length <= n) s else "…" + s.takeLast(n - 1)
 
 @Composable
 private fun digitPage(vm: ProgrammerViewModel, s: ProgState): List<List<Key?>> {
