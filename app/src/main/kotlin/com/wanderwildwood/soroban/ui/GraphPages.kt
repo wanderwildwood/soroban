@@ -37,7 +37,6 @@ import androidx.lifecycle.compose.collectAsStateWithLifecycle
 import com.mudita.mmd.components.divider.HorizontalDividerMMD
 import com.mudita.mmd.components.text.TextMMD
 import com.mudita.mmd.components.text_field.TextFieldMMD
-import com.mudita.mmd.components.top_app_bar.TopAppBarMMD
 import com.sadellie.unitto.core.common.Token
 import com.sadellie.unitto.core.ui.textfield.addTokens
 import com.sadellie.unitto.core.ui.textfield.deleteTokens
