@@ -81,7 +81,7 @@ fun SettingsScreen(prefs: Prefs, onBack: () -> Unit, onAbout: () -> Unit) {
                     note = stringResource(R.string.settings_turn_note),
                 ) { on -> prefs.update { it.copy(turnWithPhone = on) } }
             }
-            item(key = "dark") {
+            if (DarkMode.ownSwitch(context)) item(key = "dark") {
                 SwitchRow(
                     stringResource(R.string.settings_dark),
                     DarkMode.on,
