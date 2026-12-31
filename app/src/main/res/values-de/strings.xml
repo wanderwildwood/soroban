@@ -1,0 +1,246 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Abacus</string>
+
+    <!-- Read aloud by a screen reader -->
+    <string name="cd_back">Zurück</string>
+    <string name="cd_bit">Bit %1$d</string>
+    <string name="cd_about">Über</string>
+    <string name="cd_settings">Einstellungen</string>
+    <string name="cd_backspace">Das Letzte löschen</string>
+    <string name="cd_swap">Die beiden Einheiten tauschen</string>
+    <string name="cd_groups">Wählen, was umgerechnet wird</string>
+    <string name="cd_sum_actions">Kopieren, teilen oder einfügen</string>
+    <string name="cd_degrees">Winkel in Grad. Drücken für Bogenmaß.</string>
+    <string name="cd_radians">Winkel im Bogenmaß. Drücken für Grad.</string>
+
+    <string name="ok">OK</string>
+    <string name="cancel">Abbrechen</string>
+
+    <!-- The three pages, under the top bar -->
+    <string name="tab_calculate">Rechnen</string>
+    <string name="tab_graph">Graph</string>
+    <string name="tab_convert">Umrechnen</string>
+    <string name="tab_dates">Daten</string>
+
+    <!-- ============================================================ -->
+    <!-- Calculator keys. The rest are symbols: 7 + × sin π … -->
+
+    <string name="key_clear">C</string>
+    <!-- Clear, where "C" would read as the hexadecimal digit beside it -->
+    <string name="key_clear_word">Leeren</string>
+    <!-- Turns the keypad to the scientific functions -->
+    <string name="key_functions">fx</string>
+    <!-- Turns the keypad back to the digits -->
+    <string name="key_numbers">123</string>
+    <!-- Angles are in degrees; shown on the key that changes it -->
+    <string name="key_degrees">deg</string>
+    <string name="key_radians">rad</string>
+
+    <!-- On the functions page: opens the programmer's calculator -->
+    <string name="key_programmer">hex</string>
+    <string name="cd_programmer">Programmierer: Hexadezimal, Binär und Bit-Operationen</string>
+
+    <!-- ============================================================ -->
+    <!-- Programmer -->
+
+    <!-- Shows the value's bits, to flip one at a time -->
+    <string name="key_bits">Bits</string>
+    <!-- Turns the keys to the bit operations, and back to the digits -->
+    <string name="key_ops">Bitweise</string>
+    <string name="key_digits">A–F</string>
+    <!-- %1$s is QWORD, DWORD, WORD or BYTE -->
+    <string name="cd_base">Eingabe in %1$s. Drücken für die nächste Basis.</string>
+    <string name="cd_word_size">Wortgröße %1$s. Drücken für die nächste.</string>
+    <string name="cd_leave_programmer">Zurück zum gewöhnlichen Rechner</string>
+
+    <!-- ============================================================ -->
+    <!-- Graph -->
+
+    <string name="graph_add">Funktion hinzufügen</string>
+    <string name="graph_empty">Füge eine Funktion von x hinzu, um sie zu zeichnen.</string>
+    <string name="graph_hint">Drücke eine Kurve für ihren Wert; ziehen zum Verschieben, mit zwei Fingern zum Zoomen.</string>
+    <!-- %1$s the curve (y₁), %2$s x, %3$s y -->
+    <string name="graph_point">%1$s: x = %2$s, y = %3$s</string>
+    <string name="graph_degrees">Grad</string>
+    <string name="graph_radians">Bogenmaß</string>
+    <string name="graph_reset">Zurücksetzen</string>
+    <string name="graph_points">Punkte</string>
+    <string name="graph_table">Tabelle</string>
+    <string name="graph_done">Zeichnen</string>
+    <string name="graph_write_hint">eine Summe mit x darin</string>
+    <string name="graph_not_a_function">Das lässt sich noch nicht zeichnen: eine Klammer oder eine Zahl fehlt.</string>
+    <string name="cd_zoom_in">Vergrößern</string>
+    <string name="cd_zoom_out">Verkleinern</string>
+
+    <!-- %1$s the curve, %2$s x -->
+    <string name="found_root">%1$s ist 0 bei x = %2$s</string>
+    <!-- %1$s the curve, %2$s x, %3$s y -->
+    <string name="found_min">Tiefster Punkt von %1$s: x = %2$s, y = %3$s</string>
+    <string name="found_max">Höchster Punkt von %1$s: x = %2$s, y = %3$s</string>
+    <!-- %1$s and %2$s the curves, %3$s x, %4$s y -->
+    <string name="found_meet">%1$s trifft %2$s: x = %3$s, y = %4$s</string>
+
+    <string name="points_title">Punkte</string>
+    <string name="points_looking">Suche entlang der Kurven im Ansichtsfenster.</string>
+    <string name="points_none">Keine Nullstellen, Hoch- oder Tiefpunkte oder Schnittpunkte im Ansichtsfenster. Verschiebe oder zoome den Graphen, um woanders zu suchen.</string>
+    <string name="points_note">Im sichtbaren Teil des Graphen, von links nach rechts. Drücke einen, um ihn zu markieren.</string>
+    <!-- %1$s the curve -->
+    <string name="points_root">Nullstelle von %1$s</string>
+    <string name="points_min">Tiefster Punkt von %1$s</string>
+    <string name="points_max">Höchster Punkt von %1$s</string>
+    <!-- %1$s and %2$s the curves -->
+    <string name="points_meet">%1$s trifft %2$s</string>
+
+    <string name="table_title">Tabelle</string>
+    <string name="table_start">x von</string>
+    <string name="table_step">Schrittweite</string>
+    <string name="table_bad_step">Ein Start-x und eine Schrittweite über 0, als Zahlen.</string>
+
+    <string name="calc_divide_by_zero">Division durch 0 nicht möglich</string>
+    <string name="calc_error">Dafür gibt es keine Lösung</string>
+    <string name="calc_approximate">≈ Ungefähr: gerundet</string>
+
+    <!-- Held down, the sum or a value offers these -->
+    <string name="action_copy">Kopieren</string>
+    <string name="action_copy_sum">Die ganze Summe kopieren</string>
+    <string name="action_share">Teilen</string>
+    <string name="action_paste">An seine Stelle einfügen</string>
+    <string name="paste_empty">Die Zwischenablage ist leer.</string>
+    <string name="paste_nothing">Im Kopierten steht keine Zahl.</string>
+    <string name="share_nothing">Es gibt keine App auf diesem Telefon, mit der du das teilen kannst.</string>
+
+    <!-- ============================================================ -->
+    <!-- The tape -->
+
+    <string name="history_title">Band</string>
+    <string name="history_empty">Jede mit = ausgerechnete Summe wird hier aufbewahrt, die neueste zuerst.</string>
+    <!-- %1$s is how many sums the tape holds -->
+    <plurals name="history_clear">
+        <item quantity="one">Band leeren (%1$s Summe)</item>
+        <item quantity="other">Band leeren (%1$s Summen)</item>
+    </plurals>
+    <string name="history_clear_armed">Band leeren — erneut tippen</string>
+
+    <!-- ============================================================ -->
+    <!-- Converter -->
+
+    <string name="groups_title">Umrechnen</string>
+    <string name="pick_from">Umrechnen aus</string>
+    <string name="pick_to">Umrechnen in</string>
+    <string name="pick_search">Nach Name oder Symbol suchen</string>
+    <string name="pick_none">Keine Einheit mit diesem Namen.</string>
+    <!-- %1$s whole feet, %2$s inches: "5 ft 9.29 in" -->
+    <string name="convert_feet_inches">%1$s ft %2$s in</string>
+    <!-- %1$s whole pounds, %2$s ounces -->
+    <string name="convert_pounds_ounces">%1$s lb %2$s oz</string>
+    <string name="convert_no_rate">Kein Kurs auf diesem Telefon</string>
+
+    <!-- %1$s is the date of the rates carried in the app -->
+    <string name="rates_of">Wechselkurse vom %1$s</string>
+
+    <!-- A length of time written out: "1 d 2 h 30 min". %1$s is the number. -->
+    <string name="time_days">%1$s d</string>
+    <string name="time_hours">%1$s h</string>
+    <string name="time_minutes">%1$s min</string>
+    <string name="time_seconds">%1$s s</string>
+    <string name="time_milliseconds">%1$s ms</string>
+    <string name="time_microseconds">%1$s µs</string>
+    <string name="time_nanoseconds">%1$s ns</string>
+    <string name="time_attoseconds">%1$s as</string>
+
+    <!-- ============================================================ -->
+    <!-- Dates -->
+
+    <string name="dates_between">Zwischen zwei Tagen</string>
+    <string name="dates_shift">Addieren oder abziehen</string>
+    <string name="dates_from">Von</string>
+    <string name="dates_to">Bis</string>
+    <string name="dates_start">Beginnend am</string>
+    <string name="dates_add">Addieren</string>
+    <string name="dates_subtract">Abziehen</string>
+    <string name="dates_years">Jahre</string>
+    <string name="dates_months">Monate</string>
+    <string name="dates_days">Tage</string>
+    <string name="dates_same_day">Derselbe Tag</string>
+    <string name="dates_out_of_range">Zu weit für diesen Kalender</string>
+    <!-- %1$s is a number -->
+    <plurals name="years">
+        <item quantity="one">%1$s Jahr</item>
+        <item quantity="other">%1$s Jahre</item>
+    </plurals>
+    <plurals name="months">
+        <item quantity="one">%1$s Monat</item>
+        <item quantity="other">%1$s Monate</item>
+    </plurals>
+    <plurals name="weeks">
+        <item quantity="one">%1$s Woche</item>
+        <item quantity="other">%1$s Wochen</item>
+    </plurals>
+    <plurals name="days">
+        <item quantity="one">%1$s Tag</item>
+        <item quantity="other">%1$s Tage</item>
+    </plurals>
+
+    <!-- ============================================================ -->
+    <!-- Settings -->
+
+    <string name="settings_title">Einstellungen</string>
+    <string name="settings_places">Dezimalstellen</string>
+    <string name="settings_style">Zahlen geschrieben als</string>
+    <string name="settings_large">Sehr große und kleine Zahlen</string>
+    <string name="settings_large_plain">Jede Ziffer ausgeschrieben</string>
+    <string name="settings_large_e">Mit E, wie 1.2E+15</string>
+    <string name="settings_fractions">Antwort auch als Bruch zeigen</string>
+    <string name="settings_vibrate">Bei Tastendruck vibrieren</string>
+    <string name="settings_vibrate_note">Ein kurzer Tick bei jeder Taste. Bleibt still, wenn die eigene Berührungsrückmeldung des Telefons aus ist.</string>
+    <string name="settings_turn">Mit dem Telefon quer drehen</string>
+    <string name="settings_turn_note">Der Graph dreht sich; die anderen Seiten bleiben aufrecht.</string>
+    <string name="graph_functions">Funktionen</string>
+
+    <!-- ============================================================ -->
+    <!-- About -->
+
+    <string name="about_title">Abacus %1$s</string>
+    <string name="about_what">Ein Rechner mit wissenschaftlichem und Programmierer-Modus, ein Graph mit bis zu drei Kurven, ein Einheiten- und Währungsumrechner und ein Datumsrechner, gezeichnet für einen E-Ink-Bildschirm.</string>
+    <string name="about_privacy_head">Datenschutz</string>
+    <string name="about_privacy">Deine Summen, Graphen und Einstellungen bleiben auf diesem Telefon. Die App hat keine Internetberechtigung und kann nicht online gehen: Ihre Wechselkurse sind mitgeliefert, die Kurse eines Tages vom Tag, an dem diese Version erstellt wurde, und der Umrechner zeigt dieses Datum. Es gibt keine Werbung, keine Analyse und keine Verfolgung. Eine Zahl, die du kopierst oder teilst, geht nur dorthin, wohin du sie sendest. „Feed the llamas“ in Über öffnet eine Spenden-Seite (square.link) in deinem Browser, nur wenn du sie drückst. Die App sendet nichts dorthin; wenn du spendest, wird die Zahlung auf jener Seite von Square abgewickelt, nicht von dieser App.</string>
+    <string name="about_terms_head">Bedingungen</string>
+    <string name="about_terms">Diese App ist freie Software unter der GNU General Public License, nur Version 3 (der Code von Unitto, auf dem sie aufbaut, ist Version 3 oder später). Sie kommt ohne jede Gewährleistung: Nutze sie auf eigenes Risiko und prüfe jedes Ergebnis, auf das es ankommt. Sie ist ein Rechner, kein Medizin- oder Sicherheitsgerät: Verlasse dich nicht auf sie für Dosierungen, Lasten, Messungen oder Entscheidungen, bei denen eine falsche Zahl jemandem schaden könnte. Währungs- und Kryptokurse sind Richtwerte, die Kurse eines Tages aus einer freien öffentlichen Quelle, die mit der App geliefert wird, umso älter, je länger die App ohne Aktualisierung bleibt, und kein Handelsangebot. Eine Spende über „Feed the llamas“ ist freiwillig und schaltet nichts frei: Die App ist mit oder ohne Spende dieselbe.</string>
+    <string name="about_feed_the_llamas">Feed the llamas</string>
+    <string name="about_close">Schließen</string>
+    <!-- Licences page, opened from About -->
+    <string name="about_licences">Lizenzen</string>
+    <string name="licences_title">Lizenzen</string>
+    <string name="licences_source_head">Quellcode</string>
+    <string name="licences_no_text">%s braucht hier keinen Lizenztext.</string>
+    <string name="licences_licence">Abacus ist freie Software: GPL-3.0-only, Urheberrecht wander wildwood. Was ihr zugrunde liegt, behält seine eigenen Lizenzen, unten aufgeführt.</string>
+    <string name="licences_back">Zurück</string>
+    <string name="about_no_browser_address">Es ist kein Browser installiert. Die Adresse ist %1$s.</string>
+    <string name="licences_full_head">Vollständige Texte</string>
+    <string name="licences_full_gpl">GNU General Public License v3 (Volltext)</string>
+    <string name="licences_full_apache">Apache License 2.0 (Volltext)</string>
+    <string name="licences_full_ofl">SIL Open Font License 1.1 (Volltext)</string>
+    <!-- shared-about: contact row + privacy section (edit in /opt/projects/shared-about) -->
+    <string name="about_write_to">Schreib an %1$s</string>
+    <string name="about_no_mail_app">Es ist keine E-Mail-App installiert. Die Adresse ist %1$s.</string>
+    <string name="about_open_drawer">%1$s öffnen</string>
+    <string name="about_close_drawer">%1$s schließen</string>
+    <string name="about_contact_head">Kontakt</string>
+    <string name="about_links_head">Links</string>
+    <string name="privacy_who_title">Wer wir sind</string>
+    <string name="privacy_who">Diese App wird von wander wildwood hergestellt, einem unabhängigen Entwickler: eine Person, kein Unternehmen. Damit ist wander wildwood der Verantwortliche für alles, was die App selbst verarbeitet, und das ist sehr wenig: Was du eingibst, bleibt auf diesem Telefon, solange du es nicht selbst irgendwohin sendest. Die App sendet nichts hinaus: Sie hat keine Internetberechtigung. Beim Entwickler kommt nichts an.</string>
+    <string name="privacy_contact_title">Wie du uns erreichst</string>
+    <string name="privacy_contact">Schreib an email@wanderthe.dev, zu deinen Daten oder zu allem anderen.</string>
+    <string name="privacy_rights_title">Deine Rechte</string>
+    <string name="privacy_rights">Nach der DSGVO kannst du Auskunft über die zu dir gespeicherten Daten verlangen, ihre Berichtigung oder Löschung, die Einschränkung ihrer Verwendung oder Widerspruch dagegen, eine Kopie mitnehmen, eine Einwilligung widerrufen und dich bei einer Datenschutzbehörde beschweren. Da die App das Gespeicherte nur auf deinem Telefon behält, kannst du das meiste selbst tun: das Band in der App leeren, die Daten der App in Androids Einstellungen löschen oder die App deinstallieren.</string>
+    <string name="privacy_basis_title">Rechtsgrundlage und Speicherdauer</string>
+    <string name="privacy_basis">Die App gibt dem Entwickler keine personenbezogenen Daten, daher braucht der Entwickler dafür nach der DSGVO keine Rechtsgrundlage. Was die App auf diesem Telefon tut, tut sie für dich und deinen eigenen Gebrauch.</string>
+    <string name="privacy_kept">Was die App auf diesem Telefon behält, bleibt, bis du es löschst, die Daten der App in Androids Einstellungen löschst oder die App deinstallierst. Alles, was außerhalb der App gespeichert, geteilt oder abgeglichen wird, bleibt dort, bis es dort entfernt wird.</string>
+    <string name="privacy_home">Wenn Home, der Launcher des Autors, auf dem Telefon ist, folgt die App dessen Dunkelmodus-Schalter. Sie fragt Home nur, ob der Dunkelmodus an ist, und die Antwort bleibt auf dem Telefon.</string>
+    <string name="legal_updated">Zuletzt aktualisiert am 29. Dezember 2026.</string>
+    <!-- /shared-about -->
+    <string name="settings_dark">Dunkelmodus</string>
+    <string name="page_arrow_previous">Vorherige Seite</string>
+    <string name="page_arrow_next">Nächste Seite</string>
+</resources>
